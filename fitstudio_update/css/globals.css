@@ -27,6 +27,11 @@ a{
   text-decoration: none;
 }
 
+button{
+border: none;
+
+}
+
 .container {
   max-width: 1250px;
   margin: 0 auto;
