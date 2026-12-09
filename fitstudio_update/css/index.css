@@ -19,8 +19,7 @@
   align-items: center;
   gap: 28px;
 }
-.hero-text_content {
-}
+
 .hero-text_title {
   font-family: "Oswald", sans-serif;
   font-weight: 600;
@@ -92,7 +91,6 @@
 
 .news {
   padding-top: 140px;
-  padding-bottom: 100px;
 }
 
 .news-title {
@@ -128,6 +126,7 @@
 }
 
 .card_data {
+  display: inline-block;
   font-weight: 300;
   font-size: 14px;
   letter-spacing: 0.04em;
@@ -142,8 +141,7 @@
   color: #2c332f;
   margin-bottom: 12px;
 }
-.card_link-content {
-}
+
 .card_link {
   font-weight: 400;
   font-size: 16px;
@@ -152,7 +150,6 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-
 }
 
 .card_link::after {
@@ -164,6 +161,85 @@
   transition: 0.3s;
 }
 
-.card_link:hover::after{
+.card_link:hover::after {
   transform: translateX(5px);
+}
+
+.faq {
+  padding-top: 140px;
+  padding-bottom: 140px;
+  position: relative;
+}
+
+.faq::before {
+  content: "";
+  background: url(../imgs/hero_decor.svg) repeat-x;
+  width: calc(50% - 250px);
+  height: 48px;
+  z-index: -1;
+  position: absolute;
+  top: 370px;
+}
+
+.faq-title {
+  font-family: "Oswald", sans-serif;
+  font-weight: 600;
+  font-size: 48px;
+  line-height: 115%;
+  text-transform: uppercase;
+  color: #2c332f;
+  margin-bottom: 40px;
+}
+.faq-content {
+  display: flex;
+  gap: 28px;
+}
+.faq-woman {
+  width: 492px;
+  height: 531px;
+}
+
+details {
+  margin-bottom: 20px;
+  border-block: 1px solid #d3cbd9;
+}
+
+details[open] summary::after {
+  transform: rotate(180deg);
+}
+
+summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  list-style: none;
+  padding: 20px;
+  cursor: pointer;
+  font-family: "Oswald", sans-serif;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 115%;
+  text-transform: uppercase;
+  color: #2c332f;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+summary::after {
+  content: "";
+  display: inline-block;
+  width: 17px;
+  height: 22px;
+  background: url(../imgs/faq/strelka.svg) no-repeat center / cover;
+}
+
+.text-faq {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 130%;
+  color: #535755;
+  padding: 0 20px 20px;
 }
