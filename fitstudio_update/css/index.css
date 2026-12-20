@@ -15,9 +15,11 @@
 
 .hero-container {
   display: flex;
-  justify-content: center;
-  align-items: center;
   gap: 28px;
+}
+
+.hero-text_content {
+  max-width: 492px;
 }
 
 .hero-text_title {
@@ -79,16 +81,6 @@
   color: #2c332f;
 }
 
-.hero-man_img {
-  width: 353px;
-  height: 513px;
-}
-
-.hero-woman_img {
-  width: 347px;
-  height: 513px;
-}
-
 .news {
   padding-top: 140px;
 }
@@ -114,6 +106,7 @@
   height: 342px;
   background: #fff;
   overflow: hidden;
+  flex-basis: 25%;
 }
 
 .card_img {
@@ -234,6 +227,7 @@ summary::after {
   width: 17px;
   height: 22px;
   background: url(../imgs/faq/strelka.svg) no-repeat center / cover;
+  flex-shrink: 0;
 }
 
 .text-faq {
@@ -242,4 +236,113 @@ summary::after {
   line-height: 130%;
   color: #535755;
   padding: 0 20px 20px;
+}
+
+@media (width <= 1440px) {
+  .hero-img_content img {
+    width: 50%;
+  }
+}
+
+@media (width <= 992px) {
+  .hero-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero::after {
+    display: none;
+  }
+
+  .hero-text_content {
+    text-align: center;
+  }
+
+  .hero-text_title {
+    font-size: 52px;
+    margin-bottom: 30px;
+  }
+  .hero-text_prg {
+    max-width: inherit;
+    margin-bottom: 30px;
+  }
+
+  .news-content_cards {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .card {
+    max-width: 350px;
+    flex-basis: 50%;
+  }
+
+  .card_img {
+    width: 100%;
+  }
+
+  .faq-content {
+    flex-direction: column-reverse;
+    align-items: center;
+  }
+
+  .faq::before {
+    display: none;
+  }
+}
+
+@media (width <= 768px) {
+  .hero-text_title {
+    font-size: 46px;
+  }
+
+  .card {
+    max-width: 400px;
+    flex-basis: 100%;
+  }
+
+  .news-title {
+    font-size: 40px;
+    text-align: center;
+    max-width: inherit;
+    margin-bottom: 30px;
+  }
+
+  .details-summury {
+    font-size: 22px;
+  }
+  .faq-title {
+    text-align: center;
+    font-size: 40px;
+  }
+}
+
+@media (width <= 576px) {
+  .hero {
+    padding-top: 60px;
+  }
+
+  .hero-text_title {
+    font-size: 40px;
+  }
+
+  .hero-text_content {
+    max-width: 410px;
+  }
+  .hero-block_prg {
+    max-width: 125px;
+    padding: 10px;
+    font-size: 14px;
+  }
+  .news-title {
+    font-size: 34px;
+  }
+
+  .details-summury {
+    font-size: 18px;
+  }
+  .faq-title {
+    font-size: 34px;
+  }
 }

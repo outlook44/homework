@@ -1,11 +1,22 @@
 html {
   font-family: Ubuntu, sans-serif;
+  overflow-x: hidden;
+  width: 100%;
+}
+
+body {
+  overflow-x: hidden;
+  width: 100%;
 }
 
 *,
 *::before,
 *::after {
   box-sizing: border-box;
+}
+
+body {
+  min-width: 375px;
 }
 
 h1,
@@ -23,17 +34,34 @@ ul {
   margin: 0;
 }
 
-a{
+a {
   text-decoration: none;
 }
 
-button{
-border: none;
+button {
+  border: none;
+}
 
+img {
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
 }
 
 .container {
   max-width: 1250px;
   margin: 0 auto;
   padding: 0 15px;
+}
+
+@media (width <= 992px) {
+  .container {
+    max-width: 768px;
+  }
+}
+
+@media (width <= 768px) {
+  .container {
+    max-width: 576px;
+  }
 }
