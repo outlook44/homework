@@ -1,4 +1,4 @@
-.header-container {
+.header__container {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -9,11 +9,11 @@
 }
 
 
-.header-logo {
+.header__logo {
   width: 84px;
   height: 45px;
 }
-.header-title {
+.header__text {
   font-weight: 300;
   font-size: 14px;
   letter-spacing: 0.04em;
@@ -23,13 +23,13 @@
   margin-bottom: 8px;
 }
 
-.header-tel {
+.header__phone {
   font-weight: 500;
   font-size: 18px;
   color: #2c332f;
   transition: 0.3s;
 }
 
-.header-tel:hover{
+.header__phone:hover{
     color: #3596ed;
 }
